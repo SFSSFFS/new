@@ -6,46 +6,33 @@
 <meta name="theme-color" content="#080612">
 <title>A Rose for Divine</title>
 <style>
-*{box-sizing:border-box}
-:root{--rose:#a90931;--wine:#4e061d;--pink:#f35b78}
-html,body{margin:0;min-height:100%;width:100%;font-family:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;width:100%;font-family:Georgia,"Times New Roman",serif}
 body{min-height:100svh;overflow-x:hidden;color:#f8e9ed;background:#05040d}
-.space{position:fixed;inset:0;z-index:-2;background:
- radial-gradient(ellipse at 50% 43%,rgba(85,39,100,.34),transparent 33%),
- radial-gradient(ellipse at 17% 24%,rgba(54,55,122,.24),transparent 35%),
- radial-gradient(ellipse at 83% 69%,rgba(104,25,70,.19),transparent 36%),
- linear-gradient(150deg,#080611,#10091b 48%,#05040b)}
+.space{position:fixed;inset:0;z-index:-2;background:radial-gradient(ellipse at 50% 43%,rgba(85,39,100,.34),transparent 33%),radial-gradient(ellipse at 17% 24%,rgba(54,55,122,.24),transparent 35%),radial-gradient(ellipse at 83% 69%,rgba(104,25,70,.19),transparent 36%),linear-gradient(150deg,#080611,#10091b 48%,#05040b)}
 .space:before,.space:after{content:"";position:absolute;inset:-20%;background-repeat:repeat;pointer-events:none}
 .space:before{opacity:.7;background-image:radial-gradient(1px 1px at 20px 30px,#fff 98%,transparent),radial-gradient(1px 1px at 110px 90px,#d9d8ff 98%,transparent),radial-gradient(2px 2px at 180px 40px,#fff 98%,transparent),radial-gradient(1px 1px at 240px 150px,#ffd9e6 98%,transparent);background-size:290px 210px;animation:drift 95s linear infinite}
 .space:after{opacity:.38;background-image:radial-gradient(1px 1px at 50px 80px,#fff 98%,transparent),radial-gradient(1px 1px at 170px 190px,#c6bfff 98%,transparent);background-size:230px 260px;animation:drift 140s linear infinite reverse}
 @keyframes drift{to{transform:translate3d(4%,2%,0)}}
 .nebula{position:absolute;width:75vw;height:45vw;max-height:480px;left:50%;top:35%;transform:translate(-50%,-50%);border-radius:50%;filter:blur(65px);background:conic-gradient(from 30deg,transparent,#35205244,#8b315744,transparent,#293c7b33,transparent);opacity:.7}
-main{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:36px 20px 25px;text-align:center}
+main{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:30px 18px 24px;text-align:center}
 .kicker{font:10px/1.5 Arial,sans-serif;letter-spacing:.38em;text-transform:uppercase;color:#cda9bb;margin-bottom:10px;opacity:.9}
 h1{font-weight:400;font-size:clamp(29px,5.3vw,47px);letter-spacing:.02em;margin:0;text-shadow:0 0 35px #f14b7650}
 .subtitle{font:11px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#bfa6b9;margin:12px 0 0}
-.flower-stage{width:min(96vw,590px);height:min(65vh,520px);min-height:340px;position:relative;display:grid;place-items:center;cursor:pointer;touch-action:manipulation;outline:none}
+.flower-stage{width:min(92vw,440px);height:min(64vh,590px);min-height:340px;position:relative;display:grid;place-items:center;cursor:pointer;touch-action:manipulation;outline:none}
 .flower-stage:focus-visible{outline:1px solid #f7c4d2;outline-offset:6px;border-radius:50%}
-.halo{position:absolute;width:54%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#f12d5928,transparent 68%);filter:blur(12px);opacity:.3;transition:opacity 4s,transform 5s}
-.flower-stage.bloomed .halo{opacity:1;transform:scale(1.5)}
-svg{width:100%;height:100%;overflow:visible;filter:drop-shadow(0 22px 24px #0009)}
-.petal{transform-box:fill-box;transform-origin:50% 88%;opacity:.07;transition:transform 5.8s cubic-bezier(.16,.76,.16,1),opacity 2.5s ease}
-.flower-stage.bloomed .petal{opacity:1;transform:var(--open)}
-.p1{transition-delay:.12s}.p2{transition-delay:.34s}.p3{transition-delay:.56s}.p4{transition-delay:.78s}.p5{transition-delay:1s}.p6{transition-delay:1.22s}.p7{transition-delay:1.44s}.p8{transition-delay:1.66s}.p9{transition-delay:1.88s}.p10{transition-delay:2.1s}.p11{transition-delay:2.32s}.p12{transition-delay:2.54s}
-.stem{fill:none;stroke:#286346;stroke-width:7;stroke-linecap:round}
-.leaf{fill:url(#leaf);stroke:#4d9664;stroke-width:1.2;transform-box:fill-box;transform-origin:bottom center}
-.flower-stage.bloomed .leaf.left{transform:rotate(-7deg) scale(1.05)}
-.flower-stage.bloomed .leaf.right{transform:rotate(7deg) scale(1.05)}
-.center{opacity:0;transform:scale(.2);transform-origin:210px 133px;transition:all 2s 3.2s}
-.flower-stage.bloomed .center{opacity:1;transform:scale(1)}
-.message{max-width:650px;margin:-3px auto 0;opacity:0;transform:translateY(17px);transition:opacity 2.4s 3.1s,transform 2.4s 3.1s}
-.bloomed~.message{opacity:1;transform:translateY(0)}
+.halo{position:absolute;width:60%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#f12d5930,transparent 68%);filter:blur(14px);opacity:.25;transition:opacity 4s,transform 5s}
+.flower-stage.blooming .halo{opacity:1;transform:scale(1.55)}
+.rose{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;filter:drop-shadow(0 20px 24px #0009);pointer-events:none;transform:scale(.97);transform-origin:50% 58%}
+.flower-stage.blooming .rose{opacity:1;animation:rose-arrive 8.4s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rose-arrive{0%{transform:scale(.97)}100%{transform:scale(1.035)}}
+.message{max-width:650px;margin:-5px auto 0;opacity:0;transform:translateY(17px);transition:opacity 2.4s,transform 2.4s}
+.blooming~.message{opacity:1;transform:translateY(0);transition-delay:7.7s}
 .message p{font-size:clamp(17px,2.5vw,22px);line-height:1.72;margin:0;color:#f6e8ec;text-shadow:0 2px 20px #0008}
 .signature{font:10px Arial,sans-serif;letter-spacing:.34em;text-transform:uppercase;color:#c99eae;margin-top:17px}
-.tap-hint{font:10px Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#bda2b5;margin-top:20px;opacity:.8;transition:opacity .8s}
-.bloomed~.tap-hint{opacity:0;pointer-events:none}
-@media(max-height:760px){main{padding-top:20px}.flower-stage{height:48vh;min-height:280px}.message p{font-size:17px}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition-duration:.01ms!important}}
+.tap-hint{font:10px Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#bda2b5;margin-top:15px;opacity:.8;transition:opacity .8s}
+.blooming~.tap-hint{opacity:0;pointer-events:none}
+@media(max-height:700px){main{padding-top:16px}.flower-stage{height:53vh;min-height:275px}.message p{font-size:16px}}
+@media(prefers-reduced-motion:reduce){.space:before,.space:after{animation:none}.flower-stage.blooming .rose{animation:none}}
 </style>
 </head>
 <body>
@@ -56,41 +43,7 @@ svg{width:100%;height:100%;overflow:visible;filter:drop-shadow(0 22px 24px #0009
  <div class="subtitle">Especially for Divine</div>
  <div class="flower-stage" id="flower" role="button" tabindex="0" aria-label="Touch to watch the rose bloom">
   <div class="halo"></div>
-  <svg viewBox="0 0 420 430" aria-hidden="true">
-   <defs>
-    <linearGradient id="stem" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#17442e"/><stop offset=".5" stop-color="#4b9660"/><stop offset="1" stop-color="#183e2b"/></linearGradient>
-    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#75a96c"/><stop offset=".45" stop-color="#276b45"/><stop offset="1" stop-color="#123b2b"/></linearGradient>
-    <radialGradient id="outer" cx="32%" cy="18%" r="85%"><stop stop-color="#ff9baa"/><stop offset=".22" stop-color="#e94364"/><stop offset=".58" stop-color="#a80b35"/><stop offset="1" stop-color="#4b061d"/></radialGradient>
-    <linearGradient id="inner" x1="0" y1="0" x2=".85" y2="1"><stop stop-color="#ffb0b9"/><stop offset=".28" stop-color="#f04465"/><stop offset=".7" stop-color="#b30c39"/><stop offset="1" stop-color="#620725"/></linearGradient>
-    <linearGradient id="velvet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff8296"/><stop offset=".35" stop-color="#df174a"/><stop offset="1" stop-color="#740825"/></linearGradient>
-    <radialGradient id="gold"><stop stop-color="#ffe3a0"/><stop offset=".55" stop-color="#e9a33e"/><stop offset="1" stop-color="#9d531d"/></radialGradient>
-    <filter id="soft"><feGaussianBlur stdDeviation="3"/></filter>
-   </defs>
-   <ellipse cx="212" cy="382" rx="52" ry="9" fill="#000" opacity=".3" filter="url(#soft)"/>
-   <path class="stem" d="M211 190 C208 270 223 330 208 388" stroke="url(#stem)"/>
-   <path class="leaf left" d="M210 285 C164 235 112 248 135 286 C151 312 187 309 210 285Z"/>
-   <path class="leaf right" d="M213 330 C251 275 306 285 285 322 C270 346 236 347 213 330Z"/>
-   <path d="M143 280 Q173 283 204 291 M280 315 Q248 320 217 335" fill="none" stroke="#9bc17d" opacity=".45" stroke-width="1.4"/>
-   <g>
-    <path class="petal p1" style="--open:rotate(-38deg) scale(1)" d="M210 191 C130 170 112 99 153 57 C184 25 221 49 210 191Z" fill="url(#outer)" stroke="#b71943" stroke-width="1.5"/>
-    <path class="petal p2" style="--open:rotate(38deg) scale(1)" d="M210 191 C290 170 308 99 267 57 C236 25 199 49 210 191Z" fill="url(#outer)" stroke="#a90d36" stroke-width="1.5"/>
-    <path class="petal p3" style="--open:rotate(-72deg) scale(1)" d="M207 190 C121 205 86 157 112 105 C135 60 178 84 207 190Z" fill="url(#outer)" stroke="#9f0a32" stroke-width="1.4"/>
-    <path class="petal p4" style="--open:rotate(72deg) scale(1)" d="M213 190 C299 205 334 157 308 105 C285 60 242 84 213 190Z" fill="url(#outer)" stroke="#9f0a32" stroke-width="1.4"/>
-    <path class="petal p5" style="--open:rotate(-17deg) scale(1)" d="M210 188 C151 130 163 51 204 39 C252 27 266 104 210 188Z" fill="url(#inner)" stroke="#ed526f" stroke-width="1.5"/>
-    <path class="petal p6" style="--open:rotate(17deg) scale(1)" d="M210 188 C269 130 257 51 216 39 C168 27 154 104 210 188Z" fill="url(#inner)" stroke="#ed526f" stroke-width="1.5"/>
-    <path class="petal p7" style="--open:rotate(-105deg) scale(1)" d="M208 190 C137 224 114 185 137 143 C157 109 189 135 208 190Z" fill="url(#inner)" stroke="#c51a48" stroke-width="1.4"/>
-    <path class="petal p8" style="--open:rotate(105deg) scale(1)" d="M212 190 C283 224 306 185 283 143 C263 109 231 135 212 190Z" fill="url(#inner)" stroke="#c51a48" stroke-width="1.4"/>
-    <path class="petal p9" style="--open:rotate(-9deg) scale(1)" d="M210 184 C168 144 179 87 209 78 C246 72 250 128 210 184Z" fill="url(#velvet)" stroke="#fa7890" stroke-width="1.2"/>
-    <path class="petal p10" style="--open:rotate(9deg) scale(1)" d="M210 184 C252 144 241 87 211 78 C174 72 170 128 210 184Z" fill="url(#velvet)" stroke="#fa7890" stroke-width="1.2"/>
-    <path class="petal p11" style="--open:rotate(-48deg) scale(1)" d="M209 185 C169 189 159 159 179 137 C196 119 212 144 209 185Z" fill="url(#inner)" stroke="#f66c83" stroke-width="1.2"/>
-    <path class="petal p12" style="--open:rotate(48deg) scale(1)" d="M211 185 C251 189 261 159 241 137 C224 119 208 144 211 185Z" fill="url(#inner)" stroke="#f66c83" stroke-width="1.2"/>
-   </g>
-   <g class="center">
-    <path d="M210 151 C190 128 178 151 197 168 C203 174 209 180 210 183 C214 177 223 171 229 162 C244 141 222 127 210 151Z" fill="#780927" stroke="#ff8a9b" stroke-width="2"/>
-    <path d="M210 157 C199 143 191 158 204 169 C208 173 211 175 213 177 C215 171 227 165 224 156 C221 147 214 148 210 157Z" fill="url(#gold)"/>
-   </g>
-   <g fill="#fff4ed" opacity=".7"><circle cx="158" cy="92" r="2.2"/><circle cx="270" cy="120" r="1.7"/><circle cx="180" cy="65" r="1.4"/></g>
-  </svg>
+  <img class="rose" id="rose" alt="A red rose slowly opening" />
  </div>
  <section class="message" aria-live="polite">
   <p>Since I can't bring you a real flower right now, here’s a little virtual one to brighten your day. I hope you feel better soon, Divine. Take good care of yourself.</p>
@@ -98,19 +51,20 @@ svg{width:100%;height:100%;overflow:visible;filter:drop-shadow(0 22px 24px #0009
  </section>
  <div class="tap-hint" id="hint">Touch the rose to let it bloom</div>
 </main>
-<audio id="song" preload="auto" src="mucizem.mp3"></audio>
+<audio id="song" preload="auto" src="see-you-again.mp3"></audio>
 <script>
-const flower=document.getElementById('flower');
-const song=document.getElementById('song');
+const flower=document.getElementById('flower'),song=document.getElementById('song'),rose=document.getElementById('rose');
 let started=false;
 async function bloom(){
  if(started)return;
  started=true;
- flower.classList.add('bloomed');
- try{song.currentTime=0;await song.play();}catch(e){document.getElementById('hint').textContent='Tap once more to start the music';started=false;flower.classList.remove('bloomed');}
+ // Assign the animated image only after the first touch so its bloom starts at frame one.
+ rose.src='rose_bloom.webp?start='+Date.now();
+ flower.classList.add('blooming');
+ try{song.currentTime=0;await song.play();}
+ catch(e){document.getElementById('hint').textContent='The rose is blooming; tap again if the music did not start';}
 }
 flower.addEventListener('click',bloom);
 flower.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();bloom();}});
 </script>
-</body>
-</html>
+</body></html>
